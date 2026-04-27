@@ -1,0 +1,83 @@
+/*****************************
+*                            *
+*    IMPORT GLOBAL COLORS    * 
+*                            *
+*****************************/
+@import "/home/kamran/.config/matugen/colors/colors.css";
+
+/***********************
+*                      *
+*    GLOBAL STYLING    * 
+*                      *
+***********************/
+
+* {
+	background-image: none;
+	box-shadow: none;
+	padding: 0;
+	margin: 0;
+}
+
+
+/***********************
+*                      *
+*    MAIN CONTAINER    * 
+*                      *
+***********************/
+
+window {
+	background-color: alpha(@cl-bg, 0.75);
+}
+
+
+/**********************
+*                     *
+*    BUTTONS STYLE    * 
+*                     *
+**********************/
+
+button {
+	color: @cl-text;
+	background-color: alpha(@cl-bg-surface, 0.80);
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: 25%;
+	border-radius: 8px;
+	transition: all 120ms linear;
+	margin: 16px;
+	font-size: 18px;
+	border: 2px solid @cl-border;
+}
+
+button:focus,
+button:active,
+button:hover {
+	background-color: alpha(@cl-bg-surface-focus, 0.85);
+	background-size: 50%;
+	font-size: 24px;
+	font-weight: bolder;
+	border: 2px solid @cl-border-focus;
+}
+
+
+/**********************
+*                     *
+*    ICONS TO ADD     * 
+*                     *
+**********************/
+
+#lock {
+	background-image: image(url("./icons/lock.svg"));
+}
+
+#logout {
+	background-image: image(url("./icons/logout.svg"));
+}
+
+#shutdown {
+	background-image: image(url("./icons/shutdown.svg"));
+}
+
+#reboot {
+	background-image: image(url("./icons/reboot.svg"));
+}

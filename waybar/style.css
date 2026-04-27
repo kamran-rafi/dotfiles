@@ -1,0 +1,255 @@
+/*****************************
+*                            *
+*    IMPORT GLOBAL COLORS    * 
+*                            *
+*****************************/
+@import "/home/kamran/.config/matugen/colors/colors.css";
+
+/***********************
+*                      *
+*    GLOBAL STYLING    * 
+*                      *
+***********************/
+* {
+  font-family: "JetBrainsMono Nerd Font Propo";
+  font-size: 15px;
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+/***********************
+*                      *
+*    WAYBAR STYLING    * 
+*                      *
+***********************/
+window#waybar {
+  background: @cl-bg;
+}
+
+.modules-right,
+.modules-left {
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+
+/*************************
+*                        *
+*    ARCH BTN STYLING    * 
+*                        *
+*************************/
+#custom-arch {
+  margin: 2px 2px;
+  padding: 2px 0;
+  color: @cl-text;
+  background-color: @cl-bg-surface;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: all 120ms linear;
+}
+
+#custom-arch:hover {
+  background-color: @cl-bg-surface-focus;
+}
+
+/***************************
+*                          *
+*    WORKSPACES STYLING    * 
+*                          *
+***************************/
+#workspaces button {
+  margin: 2px;
+  min-width: 28px;
+  min-height: 28px;
+  border-radius: 4px;
+  color: @cl-text;
+  background-color: @cl-bg-surface;
+  transition: all 100ms linear;
+}
+
+#workspaces button:hover {
+  background-color: @cl-bg-surface-focus;
+}
+
+#workspaces button label {
+  font-size: 11px;
+}
+
+#workspaces button.active {
+  min-height: 36px;
+  background-color: @cl-bg-surface-focus;
+}
+
+
+/************************
+*                       *
+*    BATTERY STYLING    * 
+*                       *
+*************************/
+
+#battery {
+  transition: all 120ms linear;
+}
+
+#battery.charging {
+  color: #4CAF50;
+}
+
+#battery.full {
+  color: #2196F3;
+}
+
+#battery.discharging {
+  color: @cl-text;
+}
+
+#battery.warning {
+  color: #FF9800;
+}
+
+#battery.critical {
+  color: #F44336;
+}
+
+#battery.not-charging {
+  color: #9E9E9E;
+}
+
+
+/**************************
+*                         *
+*    BLUETOOTH STYLING    * 
+*                         *
+**************************/
+
+#bluetooth {
+  color: @cl-text;
+  transition: all 120ms linear;
+}
+
+#bluetooth.connected {
+  color: #2196F3;
+}
+
+#bluetooth.disabled {
+  color: #F44336;
+}
+
+
+/************************
+*                       *
+*    NETWORK STYLING    * 
+*                       *
+************************/
+
+#network {
+  color: @cl-color;
+}
+
+#network.wifi {
+  transition: all 120ms linear;
+  color: #2196F3;
+}
+
+#network.disconnected {
+  color: #F44336;
+}
+
+
+/****************************
+*                           *
+*    SESSION BTN STYLING    * 
+*                           *
+****************************/
+#custom-session {
+  padding: 4px;
+  margin: 2px;
+  background-color: @cl-bg-surface;
+  border-radius: 4px;
+  color: @cl-text;
+  transition: all 120ms linear;
+}
+
+#custom-session:hover {
+  background-color: @cl-bg-surface-focus;
+}
+
+/****************************
+*                           *
+*    SYSTEM TRAY STYLING    * 
+*                           *
+****************************/
+#system {
+  background-color: @cl-bg-surface;
+  border-radius: 4px;
+  margin: 4px 2px;
+  padding: 4px 0;
+}
+
+
+/*********************************
+*                                *
+*    Controllers TRAY STYLING    * 
+*                                *
+*********************************/
+#controllers {
+  background-color: @cl-bg-surface;
+  border-radius: 4px;
+  margin: 4px 2px;
+  padding: 4px 0;
+  color: @cl-text;
+}
+
+
+/************************
+*                       *
+*    TASKBAR STYLING    * 
+*                       *
+************************/
+#taskbar {
+  background-color: @cl-bg-surface;
+  border-radius: 4px;
+  margin: 4px 2px;
+}
+
+#taskbar button {
+  padding: 6px 0;
+}
+
+
+/*************************
+*                        *
+*    PPDaemon STYLING    * 
+*                        *
+*************************/
+
+#power-profiles-daemon.performance{
+  color: #F44336;
+}
+#power-profiles-daemon.balanced{
+  color: @cl-text;
+}
+#power-profiles-daemon.power-saver{
+  color: #4CAF50;
+}
+
+
+/**********************
+*                     *
+*    CLOCK STYLING    * 
+*                     *
+**********************/
+
+#clock {
+  color: @cl-text;
+  margin: 2px 0;
+  min-width: 28px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+#custom-notification {
+  color: @cl-text;
+}

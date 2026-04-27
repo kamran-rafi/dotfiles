@@ -1,0 +1,5 @@
+[config]
+
+[templates.waybar]
+input_path = '~/.config/matugen/template.css'
+output_path = '~/.config/matugen/colors/matugen.css'

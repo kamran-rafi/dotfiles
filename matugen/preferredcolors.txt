@@ -1,0 +1,6 @@
+BACKGROUND_COLOR = @surface
+SURFACE_COLOR = @surface_bright
+FOCUSED_SURFACE_COLOR = @surface_variant
+TEXT_COLOR = @source_color
+BORDER_COLOR = @primary
+BORDER_FOCUS = @source_color

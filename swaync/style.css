@@ -1,0 +1,218 @@
+/*****************************
+*                            *
+*    IMPORT GLOBAL COLORS    * 
+*                            *
+*****************************/
+@import "/home/kamran/.config/matugen/colors/colors.css";
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "JetBrainsMono Nerd Font Propo";
+  border: none;
+  border-radius: none;
+  color: @cl-text;
+}
+
+/*********************************
+*                                *
+*    CONTROL CENTER CONTAINER    * 
+*                                *
+*********************************/
+.control-center {
+  border-radius: 4px;
+  border: 1px solid @cl-border-focus;
+  background-color: alpha(@cl-bg, 0.90);
+}
+
+/**********************
+*                     *
+*    TITLE STYLING    * 
+*                     *
+************d**********/
+.widget-title {
+  font-weight: bold;
+  border-radius: 2px;
+  background-color: @cl-bg-surface;
+  margin: 2px;
+  padding: 8px;
+}
+
+
+/********************************
+*                               *
+*    CONTROL BUTTONS STYLING    * 
+*                               *
+************d*******************/
+.widget-buttons-grid {
+  font-weight: bolder;
+  border-radius: 2px;
+  background-color: @cl-bg-surface;
+  margin: 2px;
+  padding: 2px;
+}
+
+.widget-buttons-grid button {
+  font-size: 24px;
+  min-width: 64px;
+  min-height: 64px;
+  border-radius: 2px;
+  margin: 4px;
+  transition: all 120ms linear;
+}
+
+.widget-buttons-grid button:hover {
+  font-size: 32px;
+  background-color: @cl-bg-surface-focus;
+}
+
+.widget-volume,
+.widget-backlight {
+  border-radius: 0;
+  margin: 0;
+  margin-left: 2px;
+  margin-right: 2px;
+  padding: 8px;
+  background-color: @cl-bg-surface;
+  border-radius: 4px;
+}
+
+.widget-volume {
+  margin-top: 2px;
+}
+
+.widget-volume label,
+.widget-backlight label {
+  font-size: 16px;
+  margin-right: 8px;
+}
+
+scale trough {
+  background-color: alpha(@cl-bg, 0.5);
+  border-radius: 4px;
+}
+
+scale highlight {
+  background-color: @cl-bg-surface-focus;
+  border-radius: 4px;
+}
+
+scale slider {
+  background-color: @cl-text;
+  border-radius: 4px;
+  min-width: 16px;
+  min-height: 16px;
+}
+
+scale slider:hover {
+  background-color: @cl-bg-surface;
+}
+
+.notification-background {
+  background-color: @cl-bg;
+
+  border: 1px solid @cl-border-focus;
+  border-radius: 4px;
+  margin: 4px;
+  padding: 4px;
+}
+
+.notification {
+  margin: 4px;
+  border-radius: 4px;
+}
+
+.notification-content {
+  border-radius: 4px;
+  padding: 4px;
+  gap: 8px;
+  transition: all 120ms linear;
+  background-color: @cl-bg-surface;
+}
+
+.notification-content:hover {
+  background-color: @cl-bg-surface-focus;
+  padding: 4px;
+  gap: 8px;
+}
+
+.summary {
+  font-weight: bolder;
+  font-size: 18px;
+}
+
+.body {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.critical {
+  border-left: 2px solid #ff5c5c;
+}
+
+.low {
+  opacity: 0.8;
+}
+
+/* .notification-list{
+  background-color: yellow;
+} */
+
+.notification-group {
+  margin: 2px;
+  border-radius: 4px;
+  background-color: @cl-bg-surface;
+}
+
+.widget-dnd {
+  margin: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.widget-dnd switch {
+  background-color: @cl-bg-surface-focus;
+  border-radius: 4px;
+}
+
+.widget-dnd switch:checked {
+  background-color: @cl-border;
+  border-radius: 4px;
+}
+
+.widget-dnd switch slider {
+  background-color: @cl-text;
+  border-radius: 4px;
+}
+
+.widget-dnd switch slider:hover {
+  background-color: @cl-bg-surface;
+  border-radius: 4px;
+}
+
+/* Added Wild Card Lol */
+* {
+  border-radius: 4px;
+}
+
+.widget-mpris {
+  margin: 2px;
+  border-radius: 4px;
+  background-color: @cl-bg-surface;
+}
+
+.widget-mpris title {
+  font-weight: bold;
+  font-size: 14px;
+  color: @cl-text;
+}
+
+.widget-mpris artist {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.widget-mpris image {
+  border-radius: 4px;
+}

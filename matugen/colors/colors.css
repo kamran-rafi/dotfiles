@@ -1,0 +1,7 @@
+/* USE THIS CSS FILE TO THEME DIFFERENT PARTS OF DESKTOP ENVIORNMENT UI */
+@define-color cl-bg #2f3036;
+@define-color cl-bg-surface #38393f;
+@define-color cl-bg-surface-focus #c5c6d0;
+@define-color cl-text #3b6fd4;
+@define-color cl-border #465d91;
+@define-color cl-border-focus #3b6fd4;

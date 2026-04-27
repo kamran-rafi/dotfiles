@@ -1,0 +1,201 @@
+{
+    "layer": "top",
+    "position": "left",
+    "width": 32,
+    "modules-left": [
+        "custom/arch",
+        "clock",
+        "wlr/taskbar"
+    ],
+    "modules-center": [
+        "hyprland/workspaces"
+    ],
+    "modules-right": [
+        "custom/notification",
+        "group/controllers",
+        "group/system",
+        "custom/session"
+    ],
+    // CUSTOM ARCH BUTTON //
+    "custom/arch": {
+        "format": "",
+        "tooltip": false,
+        "on-click": "fuzzel"
+    },
+    // CLOCK //
+    "clock": {
+        "format": "{:%H\n%M}",
+        "tooltip-format": "{:%A, %d %B %Y}",
+        "interval": 60
+    },
+    // TASKBAR: where current active apps are shown //
+    "wlr/taskbar": {
+        "format": "{icon}",
+        "icon-size": 15,
+        "tooltip": false,
+        "on-click": "activate",
+        "on-click-middle": "close",
+        "ignore-list": [
+            "waybar"
+        ]
+    },
+    // WORKSPACES //
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "active": "",
+            "default": ""
+        },
+        "persistent-workspaces": {
+            "*": 3
+        }
+    },
+    // GROUPED SYSTEM MODULES //
+    "group/system": {
+        "orientation": "vertical",
+        "modules": [
+            "network",
+            "bluetooth",
+            "battery"
+        ]
+    },
+    "battery": {
+        "bat": "BAT0",
+        "interval": 60,
+        "format": "{icon}",
+        "max-length": 25,
+        "format-icons": {
+            "default": [
+                "󰂎",
+                "󰁺",
+                "󰁻",
+                "󰁼",
+                "󰁽",
+                "󰁾",
+                "󰁿",
+                "󰂀",
+                "󰂁",
+                "󰂂",
+                "󰁹"
+            ],
+            "charging": [
+                "󰢟",
+                "󰢜",
+                "󰂆",
+                "󰂇",
+                "󰂈",
+                "󰢝",
+                "󰂉",
+                "󰢞",
+                "󰂊",
+                "󰂋",
+                "󰂅"
+            ]
+        }
+    },
+    "bluetooth": {
+        // "controller": "controller1", // specify the alias of the controller if there are more than 1 on the system
+        "format": "",
+        "format-disabled": "", // an empty format will hide the module
+        "format-connected": "",
+        "tooltip-format": "{controller_alias}\t{controller_address}",
+        "tooltip-format-connected": "{controller_alias}\t{controller_address}\n\n{device_enumerate}",
+        "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}",
+        "on-click": "blueman-manager"
+    },
+    "network": {
+        "interface": "wlo1",
+        "format": "",
+        "format-wifi": "",
+        "format-ethernet": "󰊗",
+        "format-disconnected": "",
+        "tooltip-format": "{ifname} via {gwaddr} 󰊗",
+        "tooltip-format-wifi": "{essid} ({signalStrength}%) ",
+        "tooltip-format-ethernet": "{ifname} ",
+        "tooltip-format-disconnected": "Disconnected",
+        "max-length": 50,
+        "on-click": "kitty nmtui"
+    },
+    ///////////////////////
+    // GROUPED CONTROLLERS //
+    "group/controllers": {
+        "orientation": "vertical",
+        "modules": [
+            "power-profiles-daemon",
+            "backlight",
+            "pulseaudio"
+        ]
+    },
+    "backlight": {
+        "device": "intel_backlight",
+        "format": "{icon}",
+        "format-icons": [
+            "󰃞",
+            "󰃟",
+            "󰃠"
+        ],
+        "on-scroll-up": "brightnessctl set +10%",
+        "on-scroll-down": "brightnessctl set 10%-"
+    },
+    "pulseaudio": {
+        "format": "{icon}",
+        "format-bluetooth": "{icon}",
+        "format-muted": "",
+        "format-icons": {
+            "headphone": "",
+            "hands-free": "",
+            "headset": "",
+            "phone": "",
+            "phone-muted": "",
+            "portable": "",
+            "car": "",
+            "default": [
+                "",
+                ""
+            ]
+        },
+        "scroll-step": 1,
+        "on-click": "pavucontrol",
+        "ignored-sinks": [
+            "Easy Effects Sink"
+        ]
+    },
+    "power-profiles-daemon": {
+        "format": "{icon}",
+        "tooltip-format": "Power profile: {profile}\nDriver: {driver}",
+        "tooltip": true,
+        "format-icons": {
+            "default": "",
+            "performance": "",
+            "balanced": "",
+            "power-saver": ""
+        }
+    },
+    //////////////////////////////////////////
+    // CUSTOM SESSION BUTTON //
+    "custom/session": {
+        "format": "⏻",
+        "tooltip": false,
+        "on-click": "wlogout --buttons-per-row 4"
+    },
+    "custom/notification": {
+        "tooltip": true,
+        "format": "<span size='15pt'>{icon}</span>",
+        "format-icons": {
+            "notification": "󱅫",
+            "none": "󰂜",
+            "dnd-notification": "󰂠",
+            "dnd-none": "󰪓",
+            "inhibited-notification": "󰂛",
+            "inhibited-none": "󰪑",
+            "dnd-inhibited-notification": "󰂛",
+            "dnd-inhibited-none": "󰪑"
+        },
+        "return-type": "json",
+        "exec-if": "which swaync-client",
+        "exec": "swaync-client -swb",
+        "on-click": "swaync-client -t -sw",
+        "on-click-right": "swaync-client -d -sw",
+        "escape": true
+    }
+}

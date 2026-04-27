@@ -1,0 +1,43 @@
+/*****************************
+*                            *
+*    IMPORT GLOBAL COLORS    * 
+*                            *
+*****************************/
+@import "/home/kamran/.config/matugen/colors/colors.css";
+
+window {
+    background-color: alpha(@cl-bg, 0.9);
+    padding: 0;
+    margin: 0;
+}
+
+button {
+    background-color: @cl-bg-surface;
+    margin: 4px;
+    color: @cl-text;
+    background-color: @cl-bg-surface-focus;
+    border: 2px solid @cl-border;
+}
+
+button:hover {
+    background-image: none;
+    box-shadow: none;
+    background-color: @cl-bg-surface-focus;
+    border: 2px solid @cl-border-focus;
+}
+
+button:hover>image {
+    -gtk-icon-shadow: none;
+    -gtk-icon-effect: none;
+}
+
+.highlighted-button {
+    background-image: none;
+    box-shadow: none;
+    background-color: @cl-bg-surface-focus;
+    border: 2px solid @cl-border-focus;
+}
+
+.highlighted-button>image, .highlighted-button:hover>image {
+    -gtk-icon-effect: highlight;
+}
